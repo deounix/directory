@@ -26453,5 +26453,14 @@
     "ios": true,
     "newArchitecture": "new-arch-only",
     "configPlugin": true
+  },
+  {
+    "githubUrl": "https://github.com/deounix/expo-product-scanner",
+    "examples": ["https://github.com/deounix/expo-product-scanner/tree/main/example"],
+    "images": [
+      "https://raw.githubusercontent.com/deounix/expo-product-scanner/main/docs/demo.webp"
+    ],
+    "ios": true,
+    "android": true
   }
 ]
